@@ -1,0 +1,32 @@
+.register-page {
+  padding-top: 32px;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  margin-top: 24px;
+}
+
+.radio-group-container {
+  margin-bottom: 24px;
+}
+
+.radio-group-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 17px;
+  margin-bottom: 12px;
+  color: var(--text-dark);
+}
+
+.required {
+  color: var(--error);
+  margin-left: 2px;
+}
+
+.radio-group {
+  display: flex;
+}

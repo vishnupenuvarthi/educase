@@ -1,0 +1,14 @@
+.login-page {
+  padding-top: 32px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.mt-auto {
+  margin-top: 8px;
+  padding-bottom: 24px;
+}

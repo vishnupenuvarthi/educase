@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary: #6C25FF;
+  --error: #DD4A3D;
+  --text-dark: #1D2226;
+  --text-gray: #919191;
+  --bg-light: #F3F4F6;
+  --white: #FFFFFF;
+  --border-color: #E5E7EB;
+  
+  --spacing-base: 16px;
+  --border-radius-btn: 12px;
+  --border-radius-input: 8px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Rubik', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  max-width: 375px;
+  min-height: 100vh;
+  background-color: var(--white);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Typography */
+h1 {
+  font-size: 28px;
+  font-weight: 500;
+  color: var(--text-dark);
+  margin-bottom: 12px;
+  line-height: 36px;
+}
+
+p.subtitle {
+  font-size: 18px;
+  color: var(--text-dark);
+  margin-bottom: 32px;
+  line-height: 26px;
+}
+
+/* Utility classes */
+.page-container {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

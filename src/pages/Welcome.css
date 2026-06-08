@@ -1,0 +1,20 @@
+.welcome-page {
+  justify-content: flex-end;
+  padding-bottom: 32px;
+}
+
+.welcome-content {
+  margin-top: auto;
+}
+
+.welcome-content h1 {
+  line-height: 17px;
+  margin-bottom: 24px;
+}
+
+.welcome-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+}
